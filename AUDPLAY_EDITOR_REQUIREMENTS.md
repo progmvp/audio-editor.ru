@@ -8,7 +8,7 @@ complies with it.
 
 **Project:** AudPlay --- a standalone, modular, browser-based audio
 editor\
-**Current test site:** https://audplay.podberimuzyku.ru/\
+**Current test site:** https://audplay.podberimuzyku.ru/
 **Current baseline:** Version 0.1.0
 
 ## 1. Core Project Goals
